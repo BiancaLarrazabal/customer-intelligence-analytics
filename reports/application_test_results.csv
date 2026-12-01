@@ -1,0 +1,13 @@
+Test,Status,Execution_Time_Seconds,Details
+Executive overview KPI validation,PASSED,5.630000903999644,
+Prioritization simulator,PASSED,7.4972493340001165,
+Customer explorer initialization,PASSED,3.1063879370003633,
+Customer identifier search,PASSED,3.181247202999657,
+Customer segment filter,PASSED,4.099195749000501,
+Historical monetary value filter,PASSED,3.786347416999888,
+Purchase probability filter,PASSED,2.1703153580001526,
+Empty search handling,PASSED,1.8154528280001614,
+Retention and cohort page,PASSED,1.7570445179999297,
+Predictive model performance page,PASSED,1.6791086550001637,
+Explainability page,PASSED,2.0278181020003103,
+Explainability method switching,PASSED,2.864075651999883,

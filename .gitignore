@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+*.db
+*.db-*
+reproduced-artifacts/
+data/raw/
+.DS_Store

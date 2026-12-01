@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it and the original dataset."
+title: "Customer Intelligence System: Behavioral Segmentation, Retention Modelling and Predictive Analytics"
+authors:
+  - family-names: Larrazabal Greppo
+    given-names: Bianca
+version: 1.0.0
+type: software
