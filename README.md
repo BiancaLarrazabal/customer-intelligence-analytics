@@ -12,6 +12,7 @@ Data Science & Business Analytics | Research & Portfolio Project | Version 1.0.0
 ![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-v1.0.0-26766F)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24729822.svg)](https://doi.org/10.5281/zenodo.24729822)
 [![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Launch%20Application-26766F?logo=streamlit&logoColor=white)](https://bianca-customer-intelligence.streamlit.app/)
 
 **Live Interactive Application:**  
@@ -586,13 +587,21 @@ These items are proposed research extensions and are not implemented capabilitie
 
 ## 16. Citation
 
-Citation metadata is available through the `CITATION.cff` file and GitHub's built-in citation functionality.
+This software is archived in Zenodo and has a persistent Digital Object Identifier (DOI).
 
-Suggested citation:
+### Suggested citation (APA 7)
 
-Larrazabal Greppo, B. (2026). *Customer Intelligence System: Behavioral Segmentation, Retention Modelling and Predictive Analytics* (Version 1.0.0). GitHub.
+Larrazabal Greppo, B. (2026). *Customer Intelligence System: Behavioral Segmentation, Retention Modelling and Predictive Analytics* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24729822
 
-https://github.com/BiancaLarrazabal/customer-intelligence-analytics
+### Persistent identifiers
+
+- Version-specific DOI: https://doi.org/10.5281/zenodo.24729822
+- All versions DOI: https://doi.org/10.5281/zenodo.24729821
+- Author ORCID: https://orcid.org/0009-0002-9033-1235
+- Source code: https://github.com/BiancaLarrazabal/customer-intelligence-analytics
+- Interactive dashboard: https://bianca-customer-intelligence.streamlit.app/
+
+Machine-readable citation metadata is available in the `CITATION.cff` file.
 
 ## 17. License
 
