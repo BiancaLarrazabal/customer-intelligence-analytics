@@ -1,8 +1,31 @@
 cff-version: 1.2.0
-message: "If you use this project, please cite it and the original dataset."
+message: "If you use this software, please cite the archived version available on Zenodo."
 title: "Customer Intelligence System: Behavioral Segmentation, Retention Modelling and Predictive Analytics"
-authors:
-  - family-names: Larrazabal Greppo
-    given-names: Bianca
-version: 1.0.0
 type: software
+authors:
+  - family-names: "Larrazabal Greppo"
+    given-names: "Bianca"
+    orcid: "https://orcid.org/0009-0002-9033-1235"
+version: "1.0.0"
+date-released: "2026-12-01"
+doi: "10.5281/zenodo.24729822"
+license: MIT
+repository-code: "https://github.com/BiancaLarrazabal/customer-intelligence-analytics"
+url: "https://bianca-customer-intelligence.streamlit.app/"
+abstract: "An AI-assisted data science research and software project integrating customer segmentation, retention analysis, temporal predictive modelling, model explainability and interactive business intelligence using historical retail transactions."
+keywords:
+  - Data Science
+  - Machine Learning
+  - Python
+  - SQL
+  - Customer Intelligence
+  - Customer Segmentation
+  - Predictive Analytics
+  - RFM Analysis
+  - Random Forest
+  - Retention Analysis
+  - Explainable AI
+  - Business Intelligence
+  - Data Engineering
+  - Streamlit
+  - Temporal Validation
