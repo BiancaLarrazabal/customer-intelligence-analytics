@@ -12,6 +12,10 @@ Data Science & Business Analytics | Research & Portfolio Project | Version 1.0.0
 ![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-v1.0.0-26766F)
+[![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Launch%20Application-26766F?logo=streamlit&logoColor=white)](https://bianca-customer-intelligence.streamlit.app/)
+
+**Live Interactive Application:**  
+https://bianca-customer-intelligence.streamlit.app/
 
 ---
 
