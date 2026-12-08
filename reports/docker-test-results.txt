@@ -1,0 +1,13 @@
+﻿test_customer_isolation (test_reconciliation.TestReconciliation.test_customer_isolation) ... ok
+test_excess_cancellation (test_reconciliation.TestReconciliation.test_excess_cancellation) ... ok
+test_fifo_multiple_purchases (test_reconciliation.TestReconciliation.test_fifo_multiple_purchases) ... ok
+test_full_cancellation (test_reconciliation.TestReconciliation.test_full_cancellation) ... ok
+test_future_purchase_protection (test_reconciliation.TestReconciliation.test_future_purchase_protection) ... ok
+test_partial_cancellation (test_reconciliation.TestReconciliation.test_partial_cancellation) ... ok
+test_price_consistency (test_reconciliation.TestReconciliation.test_price_consistency) ... ok
+test_unmatched_cancellation (test_reconciliation.TestReconciliation.test_unmatched_cancellation) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.042s
+
+OK
