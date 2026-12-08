@@ -1,0 +1,61 @@
+name: Docker CI
+
+on:
+  push:
+    branches:
+      - main
+      - feature/docker-containerization
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Build Docker image
+        run: docker build -t customer-intelligence:ci .
+
+      - name: Validate Python dependencies
+        run: docker run --rm customer-intelligence:ci python -m pip check
+
+      - name: Run automated unit tests
+        run: docker run --rm customer-intelligence:ci python -m unittest discover -s tests -v
+
+      - name: Start application container
+        run: |
+          docker run -d \
+            --name customer-intelligence-ci \
+            -p 127.0.0.1:8501:8501 \
+            customer-intelligence:ci
+
+      - name: Validate application health
+        run: |
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:8501/_stcore/health; then
+              echo "Application health check passed."
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Application health check failed."
+          exit 1
+
+      - name: Display application logs on failure
+        if: failure()
+        run: docker logs customer-intelligence-ci || true
+
+      - name: Clean up container
+        if: always()
+        run: docker rm -f customer-intelligence-ci || true
