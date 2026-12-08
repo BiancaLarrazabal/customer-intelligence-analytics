@@ -3,18 +3,18 @@
 ### Behavioral Segmentation, Retention Modelling and Predictive Analytics
 
 **Bianca Larrazabal Greppo**  
-Data Science & Business Analytics | Research & Portfolio Project | Version 1.1.0 (development)
+Data Science & Business Analytics | Research & Portfolio Project | Version 1.1.0
 
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-SQLite-003B57?logo=sqlite&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-scikit--learn-F7931E)
 ![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
-![Status](https://img.shields.io/badge/Status-v1.1.0--development-26766F)
+![Status](https://img.shields.io/badge/Status-v1.1.0-26766F)
 ![Docker](https://img.shields.io/badge/Container-Docker-2496ED?logo=docker&logoColor=white)
 [![Docker CI](https://github.com/BiancaLarrazabal/customer-intelligence-analytics/actions/workflows/docker-ci.yml/badge.svg?branch=main)](https://github.com/BiancaLarrazabal/customer-intelligence-analytics/actions/workflows/docker-ci.yml)
 [![Azure](https://img.shields.io/badge/Cloud-Azure%20Container%20Apps-0078D4)](https://customer-intelligence.icyplant-34a21a55.spaincentral.azurecontainerapps.io)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24729822.svg)](https://doi.org/10.5281/zenodo.24729822)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24986459.svg)](https://doi.org/10.5281/zenodo.24986459)
 [![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Launch%20Application-26766F?logo=streamlit&logoColor=white)](https://bianca-customer-intelligence.streamlit.app/)
 
 **Live interactive applications:**
@@ -25,7 +25,7 @@ Data Science & Business Analytics | Research & Portfolio Project | Version 1.1.0
 
 The Azure application may take longer to respond after inactivity because it is configured to scale to zero.
 
-The current development version extends the archived v1.0.0 research release with containerization, automated software validation, image distribution and cloud deployment infrastructure. The analytical methodology and research results remain unchanged.
+Version 1.1.0 extends the original v1.0.0 research release with containerization, automated software validation, image distribution and cloud deployment infrastructure. The analytical methodology and research results remain unchanged.
 
 ---
 
@@ -546,7 +546,7 @@ Remove the stopped container if required:
 docker rm customer-intelligence
 ```
 
-The published image currently uses the tag `1.0.0`. This is the container image tag, while the repository documentation reflects the subsequent v1.1.0 development extension.
+The validated container image currently uses the tag `1.0.0`. This image contains the dashboard runtime deployed on Microsoft Azure, while version 1.1.0 represents the expanded research software and engineering documentation.
 
 ### Option C — Build the Docker Image from Source
 
@@ -1071,34 +1071,37 @@ These items are proposed research and engineering extensions and are not impleme
 
 ## 16. Citation
 
-The original v1.0.0 software release is archived in Zenodo and has a persistent Digital Object Identifier (DOI).
+The Customer Intelligence System is archived in Zenodo with persistent Digital Object Identifiers (DOIs), ensuring academic citation, version traceability and long-term accessibility.
 
-The v1.1.0 development update has not yet been archived. The following citation therefore refers specifically to the existing v1.0.0 release.
+Version 1.1.0 extends the original research software with Docker containerization, continuous integration, public container image distribution, Microsoft Azure deployment and infrastructure monitoring.
 
-### Suggested citation (APA 7)
+The original analytical methodology and predictive results remain unchanged.
 
-Larrazabal Greppo, B. (2026). *Customer Intelligence System: Behavioral Segmentation, Retention Modelling and Predictive Analytics* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24729822
+### Suggested Citation (APA 7)
+
+Larrazabal Greppo, B. (2026). *Customer Intelligence System: Behavioral Segmentation, Retention Modelling and Predictive Analytics* (Version 1.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24986459
 
 ### Persistent Identifiers and Project Resources
 
-- Version-specific DOI (v1.0.0): https://doi.org/10.5281/zenodo.24729822
+- Current version DOI (v1.1.0): https://doi.org/10.5281/zenodo.24986459
+- Original version DOI (v1.0.0): https://doi.org/10.5281/zenodo.24729822
 - All versions DOI: https://doi.org/10.5281/zenodo.24729821
 - Author ORCID: https://orcid.org/0009-0002-9033-1235
 - Source code: https://github.com/BiancaLarrazabal/customer-intelligence-analytics
-- Interactive dashboard (Streamlit): https://bianca-customer-intelligence.streamlit.app/
 - Interactive dashboard (Azure): https://customer-intelligence.icyplant-34a21a55.spaincentral.azurecontainerapps.io
+- Interactive dashboard (Streamlit): https://bianca-customer-intelligence.streamlit.app/
 - Container package: https://github.com/users/BiancaLarrazabal/packages/container/package/customer-intelligence-analytics
 
 Machine-readable citation metadata is available in the `CITATION.cff` file.
 
 ### Version History
 
-| Version | Status | Scope |
+| Version | Release Date | Scope |
 |---|---|---|
-| 1.0.0 | Published and archived in Zenodo | Original analytical research, software implementation and interactive dashboard |
-| 1.1.0 | Development update | Docker, continuous integration, public container registry, Azure deployment and operational monitoring |
+| 1.0.0 | December 1, 2026 | Original analytical research, predictive modelling, software implementation and interactive dashboard |
+| 1.1.0 | December 8, 2026 | Docker containerization, continuous integration, public container registry, Azure cloud deployment, automatic scaling configuration and infrastructure monitoring |
 
-The v1.1.0 development extension does not alter the original analytical results or introduce a newly trained predictive model.
+Version 1.1.0 represents an application engineering and cloud infrastructure extension of the original research software, without introducing changes to the analytical methodology, historical datasets or trained predictive models.
 
 ## 17. License
 
@@ -1124,4 +1127,4 @@ Machine Learning, Business Intelligence and Cloud Application Development
 
 ---
 
-*Customer Intelligence System | Research & Portfolio Project | Version 1.1.0 (development) | 2026*
+*Customer Intelligence System | Research & Portfolio Project | Version 1.1.0 | 2026*
