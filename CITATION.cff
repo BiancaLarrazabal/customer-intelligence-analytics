@@ -6,13 +6,13 @@ authors:
   - family-names: "Larrazabal Greppo"
     given-names: "Bianca"
     orcid: "https://orcid.org/0009-0002-9033-1235"
-version: "1.0.0"
-date-released: "2026-12-01"
-doi: "10.5281/zenodo.24729822"
+version: "1.1.0"
+date-released: "2026-12-08"
+doi: "10.5281/zenodo.24986459"
 license: MIT
 repository-code: "https://github.com/BiancaLarrazabal/customer-intelligence-analytics"
-url: "https://bianca-customer-intelligence.streamlit.app/"
-abstract: "An AI-assisted data science research and software project integrating customer segmentation, retention analysis, temporal predictive modelling, model explainability and interactive business intelligence using historical retail transactions."
+url: "https://customer-intelligence.icyplant-34a21a55.spaincentral.azurecontainerapps.io"
+abstract: "An AI-assisted data science research and software project integrating customer segmentation, retention analysis, temporal predictive modelling, model explainability and interactive business intelligence using historical retail transactions. Version 1.1.0 extends the original analytical implementation with Docker containerization, automated software testing, continuous integration through GitHub Actions, public container image distribution through GitHub Container Registry and cloud deployment on Microsoft Azure Container Apps, including automatic scaling, infrastructure monitoring and cost governance. The original analytical methodology and predictive results remain unchanged."
 keywords:
   - Data Science
   - Machine Learning
@@ -31,6 +31,17 @@ keywords:
   - Streamlit
   - Temporal Validation
   - Software Testing
+  - Software Engineering
+  - Docker
+  - Containerization
+  - Continuous Integration
+  - GitHub Actions
+  - GitHub Container Registry
+  - Microsoft Azure
+  - Azure Container Apps
+  - Cloud Computing
+  - Cloud Deployment
+  - Infrastructure Monitoring
   - Research Software
   - Research Reproducibility
   - Open Science
